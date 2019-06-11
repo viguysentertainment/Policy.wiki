@@ -1,6 +1,7 @@
 1. Terms
 
 By accessing our app, Super Chef World, you are agreeing to be bound by these terms of service, all applicable laws and regulations, and agree that you are responsible for compliance with any applicable local laws. If you do not agree with any of these terms, you are prohibited from using or accessing Super Chef World. The materials contained in Super Chef World are protected by applicable copyright and trademark law.
+
 2. Use License
 
     Permission is granted to temporarily download one copy of Super Chef World per device for personal, non-commercial transitory viewing only. This is the grant of a license, not a transfer of title, and under this license you may not:
@@ -19,15 +20,19 @@ By accessing our app, Super Chef World, you are agreeing to be bound by these te
 4. Limitations
 
 In no event shall VIGuys or its suppliers be liable for any damages (including, without limitation, damages for loss of data or profit, or due to business interruption) arising out of the use or inability to use Super Chef World, even if VIGuys or a VIGuys authorized representative has been notified orally or in writing of the possibility of such damage. Because some jurisdictions do not allow limitations on implied warranties, or limitations of liability for consequential or incidental damages, these limitations may not apply to you.
+
 5. Accuracy of materials
 
 The materials appearing in Super Chef World could include technical, typographical, or photographic errors. VIGuys does not warrant that any of the materials on Super Chef World are accurate, complete or current. VIGuys may make changes to the materials contained in Super Chef World at any time without notice. However VIGuys does not make any commitment to update the materials.
+
 6. Links
 
 VIGuys has not reviewed all of the sites linked to its app and is not responsible for the contents of any such linked site. The inclusion of any link does not imply endorsement by VIGuys of the site. Use of any such linked website is at the user's own risk.
+
 7. Modifications
 
 VIGuys may revise these terms of service for its app at any time without notice. By using Super Chef World you are agreeing to be bound by the then current version of these terms of service.
+
 8. Governing Law
 
 These terms and conditions are governed by and construed in accordance with the laws of Viet Nam and you irrevocably submit to the exclusive jurisdiction of the courts in that State or location.
